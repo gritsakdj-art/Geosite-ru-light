@@ -1,7 +1,8 @@
 """R4.1: durable, immutable preparation records for promotion transactions.
 
-This module is not yet called by the production workflow. A prepared record
-is NOT authority to publish or replay. It retains exact target objects and
+This module is called by the production workflow (guard, recovery and
+publication authorization in blank.yml and apply_auto_promotion.py). A prepared
+record is NOT authority to publish or replay. It retains exact target objects and
 the already sealed derived release bundle, not downloaded source archives.
 """
 import hashlib
