@@ -1192,12 +1192,12 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
         with:
-          go-version: '1.26.10'
+          go-version: '1.26.12'
           cache: false
       - name: Compile pinned VPN toolkit without network measurements
         run: |
           set -euo pipefail
-          test "$(go version | awk '{print $3}')" = go1.26.10
+          test "$(go version | awk '{print $3}')" = go1.26.12
           mkdir "$RUNNER_TEMP/vpn-kit"
           (cd .vpn-pilot/geoip-release && sha256sum -c geoip_RU.dat.sha256sum)
           (cd .vpn-pilot/upstream/.github/reachability/inventory && GOTOOLCHAIN=local go build -mod=mod -o "$RUNNER_TEMP/vpn-kit/vpn-inventory" .)

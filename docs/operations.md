@@ -77,7 +77,7 @@ Rolling sidecar проверяет согласованность, не явля
 
 ## 6. Проверки разработчика
 
-В отдельном checkout с Go из go.mod (1.26.10 на срезе), подготовленными Python dependencies, без production env и GH write credentials:
+В отдельном checkout с Go из go.mod (1.26.12), подготовленными Python dependencies, без production env и GH write credentials:
 
 ```sh
 python3 -m unittest discover -s tools -p 'test_*.py'

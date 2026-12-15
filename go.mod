@@ -1,10 +1,10 @@
 module github.com/SpeedeMiner/Geosite-ru-light
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/v2fly/v2ray-core/v5 v5.56.0
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 	google.golang.org/protobuf v1.36.12
 )
 
