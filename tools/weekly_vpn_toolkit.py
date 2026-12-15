@@ -62,7 +62,7 @@ def context(env=None):
     require(revision(".")==result["GITHUB_SHA"],"toolkit checkout mismatch")
     require(all(revision(p)==sha for p,sha in PINS.items()),"pinned checkout mismatch")
     require(platform.system()=="Linux" and platform.machine()=="x86_64","unsupported toolkit platform")
-    return dict(result,pins=PINS,platform="linux-amd64",go="1.26.10",
+    return dict(result,pins=PINS,platform="linux-amd64",go="1.26.12",
                 inputs={name:identity(GEOIP/name) for name in INPUTS},
                 python=dict(implementation=sys.implementation.name,version=list(sys.version_info[:3]),
                             abi=sys.implementation.cache_tag,platform=sysconfig.get_platform()),
